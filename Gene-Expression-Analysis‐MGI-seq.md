@@ -15,3 +15,19 @@ conda install -c bioconda multiqc fastqc -y
 
 mkdir -p multiqc_out && multiqc fastQC_out -o multiqc_out
 
+## trimmomatic 
+###installation
+/Users/dennisotieno/miniconda3/envs/trimmomatic/share/trimmomatic-0.40-0/trimmomatic.jar
+
+java -jar /Users/dennisotieno/miniconda3/envs/trimmomatic/share/trimmomatic-0.40-0/trimmomatic.jar
+
+**Create a shortcut so you don’t type that monster path every time:**
+alias trimmomatic="java -jar /Users/dennisotieno/miniconda3/envs/trimmomatic/share/trimmomatic-0.40-0/trimmomatic.jar"
+
+#####command used 
+TrimmomaticPE: Started with arguments:
+ -phred33 Sample1_1.fastq.gz Sample1_2.fastq.gz Sample1_1_P.fastq.gz Sample1_1_U.fastq.gz Sample1_2_P.fastq.gz Sample1_2_U.fastq.gz SLIDINGWINDOW:3:20 MINLEN:20
+
+
+
+
