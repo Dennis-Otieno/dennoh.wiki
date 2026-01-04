@@ -39,5 +39,14 @@ FastQC_trimmed_out && fastqc *_1_P.fastq.gz *_2_P.fastq.gz -o FastQC_trimmed_out
 
 mkdir -p multiqc_trimmed_out && multiqc fastQC_trimmed_out -o multiqc_trimmed_out
 
+### Building star genome index.
+
+STAR --runThreadN 8 \
+--runMode genomeGenerate \
+--genomeDir genome_index \
+--genomeFastaFiles Homo_sapiens.GRCh38.dna.primary_assembly.fa \
+--sjdbGTFfile Homo_sapiens.GRCh38.109.gtf \
+--sjdbOverhang 149
+
 
 
